@@ -55,6 +55,7 @@ Una sola palabra: **ha'in, ha'ach, ha', ha'onh, ha'ex**, también con partícula
 - La persona **pierde la h** detrás del tiempo: ix + hin → *ixin-*, tz + hin + ha → *tzina-* (*tzinalak'a'* «me abrazás»).
 - Con *max, maj, wan* la palabra de negación o tiempo va aparte y la persona conserva la h: *max hinxiwlaj, max hatak'a'*.
 - *Te, komon, wach', am* quedan aparte: *ix te aj winh*.
+- Sin excepciones por verbo: *ixab'an* «oíste» va junto y sin h, como *ixwab', ixyab', tzab'i, olyab'* en la ALMG (verbo *ab'* «oír»; *ab'ix* «noticia»). Revisado con el hablante.
 - **«Ix» también es «mujer»** y va separado: *ix Eva, ix ha criada*. Listas en `tools/ix_mujer.txt` y `tools/ix_doble.txt`.
 
 ## 8. Persona + verbo sin tiempo
