@@ -26,6 +26,8 @@ El texto vigente es `CHSM.xml` (Zefania XML). Con cada cambio en `main` la acci�
 - **Zefania XML para otros programas**: `https://github.com/encuentrocondios/biblia-chuj-smi/releases/latest/download/CHSM.xml`
 - **Módulo de MyBible (Android)**: ver los *releases*. Registry: `https://github.com/encuentrocondios/biblia-chuj-smi/releases/latest/download/CHSMI.registry.json`
 
+**Reglas de ortografía, decisiones y orden de las herramientas: [docs/ORTOGRAFIA.md](docs/ORTOGRAFIA.md).**
+
 Herramientas (`tools/`):
 
 - `build_api.py`: genera la API y empaqueta `visor/` en `output/`.
@@ -33,6 +35,7 @@ Herramientas (`tools/`):
 - `fix_prestamos.py`: devuelve la ortografía española a préstamos y nombres propios (`nacional`, `sacerdote`, `Coat`), dejando prefijos y sufijos chuj. Necesita el texto original: `git show 2b5b0d3:CHSM.xml > original.xml`.
 - `fix_saltillo.py`: saltillo entre vocales (`k'een` → `k'e'en`); las vocales distintas solo según `saltillo_almg.tsv`.
 - `decisiones.tsv` y `aplicar_decisiones.py`: decisiones del revisor (hablante), palabra por palabra, y el script que las aplica.
+- `fix_pronombres.py`, `fix_posesivos.py`, `fix_verbos.py`, `fix_persona.py`, `fix_tu_quien.py`: reglas 5 a 9 de `docs/ORTOGRAFIA.md`.
 - `zefania_to_mybible.py`: convierte el XML en módulo `.SQLite3` para MyBible.
 
 El español de comparación es Reina-Valera **1909**. La 1960 tiene derechos de autor y no se incluye.
