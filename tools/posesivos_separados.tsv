@@ -1,0 +1,256 @@
+# «ha» que no es posesivo (o es dudoso) ante una palabra de tools/posesivos.txt: queda separado. ocurrencia = n.º de «ha + palabra» en el versículo
+# libro	capítulo	versículo	ocurrencia	texto	motivo
+Génesis	12	7	1	Ha chonhab'	enfoque
+Génesis	25	18	1	Ha masanil	enfoque
+Génesis	30	39	1	Ha masanil	enfoque
+Génesis	34	20	1	Ha masanil	enfoque
+Génesis	41	30	1	ha wejel	enfoque
+Génesis	43	34	1	Ha wa'el	enfoque
+Génesis	49	26	2	Ha masanil	enfoque
+Éxodo	9	19	2	ha masanil	enfoque
+Levítico	6	5	1	Ha silab'	enfoque
+Levítico	6	5	2	ha tumin	enfoque
+Levítico	6	13	1	ha masanil	enfoque
+Levítico	10	6	1	ha masanil	enfoque
+Levítico	13	42	1	ha pichul	enfoque
+Levítico	25	16	1	ha sat	enfoque
+Números	13	12	1	Ha chonhab'	enfoque
+Números	18	1	1	ha yahelal	enfoque
+Números	18	21	1	ha masanil	enfoque
+Números	24	8	1	Ha chonhab'	enfoque
+Números	24	18	1	Ha chonhab'	enfoque
+Números	24	20	1	Ha chonhab'	enfoque
+Números	31	22	1	Ha masanil	enfoque
+Números	34	12	1	Ha masanil	enfoque
+Deuteronomio	2	14	1	ha masanil	enfoque
+Deuteronomio	4	5	1	ha k'ayb'ub'al	enfoque
+Deuteronomio	4	46	1	Ha lu'um	enfoque
+Deuteronomio	12	31	1	ha masanil	enfoque
+Deuteronomio	13	10	1	ha masanil	enfoque
+Deuteronomio	18	12	1	ha masanil	enfoque
+Deuteronomio	29	20	1	Ha masanil	enfoque
+Deuteronomio	32	2	1	Ha k'ayb'ub'al	enfoque
+Deuteronomio	32	2	2	Ha lolonel	enfoque
+Josué	1	16	1	Ha masanil	enfoque
+Josué	5	4	1	ha masanil	enfoque
+Josué	10	2	1	ha chonhab'	enfoque
+Josué	10	6	2	ha masanil	enfoque
+Josué	13	14	1	ha masanil	enfoque
+Josué	14	13	1	Ha chonhab'	enfoque
+Josué	17	7	1	ha chonhab'	enfoque
+Josué	21	12	1	ha chonhab'	enfoque
+Josué	21	14	1	ha masanil	enfoque
+Jueces	6	38	2	ha sat	enfoque
+Jueces	18	27	1	Ha masanil	enfoque
+Jueces	18	28	1	Ha chonhab'	enfoque
+Jueces	19	30	1	Ha masanil	enfoque
+Jueces	21	1	1	Ha masanil	enfoque
+Jueces	21	14	1	Ha masanil	enfoque
+Rut	1	15	1	ha chamel	enfoque
+Rut	3	17	1	Ha masanil	enfoque
+1 Samuel	2	36	1	ha masanil	enfoque
+1 Samuel	9	2	1	Ha masanil	enfoque
+1 Samuel	20	2	1	ha masanil	enfoque
+1 Samuel	20	6	2	ha masanil	enfoque
+1 Samuel	22	21	1	ha masanil	enfoque
+1 Samuel	25	24	1	Ha chukal	enfoque
+1 Samuel	27	6	1	ha chonhab'	enfoque
+2 Samuel	2	7	1	ha masanil	enfoque
+2 Samuel	8	11	1	Ha masanil	enfoque
+2 Samuel	12	11	1	Ha yahelal	enfoque
+2 Samuel	16	4	1	ha masanil	enfoque
+2 Samuel	19	1	1	ha tzalajk'olal	enfoque
+2 Samuel	22	6	1	Ha chamel	enfoque
+1 Reyes	4	17	1	Ha masanil	enfoque
+1 Reyes	4	18	1	Ha masanil	enfoque
+1 Reyes	7	9	1	Ha masanil	enfoque
+1 Reyes	14	8	2	ha masanil	enfoque
+1 Reyes	22	3	1	ha chonhab'	enfoque
+2 Reyes	10	10	1	ha masanil	enfoque
+2 Reyes	12	13	1	ha masanil	enfoque
+2 Reyes	15	16	1	ha chukal	enfoque
+2 Reyes	16	15	1	ha masanil	enfoque
+2 Reyes	21	2	1	Ha masanil	enfoque
+1 Crónicas	1	23	1	Ha masanil	enfoque
+1 Crónicas	6	22	1	ha chonhab'	enfoque
+1 Crónicas	12	34	1	Ha masanil	enfoque
+1 Crónicas	15	22	1	Ha pichul	enfoque
+1 Crónicas	29	17	3	ha masanil	enfoque
+2 Crónicas	31	20	1	Ha masanil	enfoque
+Esdras	10	7	1	ha masanil	enfoque
+Nehemías	8	8	1	Ha wa'el	enfoque
+Nehemías	8	8	2	ha tzalajk'olal	enfoque
+Nehemías	11	4	1	Ha masanil	enfoque
+Nehemías	12	28	1	ha masanil	enfoque
+Ester	7	2	1	ha nanhalok	enfoque
+Ester	9	20	1	ha masanil	enfoque
+Job	5	6	1	Ha yahelal	enfoque
+Job	15	24	1	Ha yahelal	enfoque
+Job	18	12	1	ha yahelal	enfoque
+Job	28	12	1	ha jelanil	enfoque
+Job	28	13	1	Ha jelanil	enfoque
+Job	28	18	1	Ha jelanil	enfoque
+Job	29	14	1	Ha tojolal	enfoque
+Job	36	17	1	ha yahelal	enfoque
+Job	36	21	3	ha yahelal	enfoque
+Salmos	18	5	1	Ha chamel	enfoque
+Salmos	25	3	1	ha masanil	enfoque
+Salmos	31	10	1	Ha kusk'olal	enfoque
+Salmos	33	5	1	ha tojolal	enfoque
+Salmos	37	37	1	ha junk'olal	enfoque
+Salmos	49	13	1	ha chamel	enfoque
+Salmos	50	14	1	Ha silab'	enfoque
+Salmos	52	3	1	Ha chukal	enfoque
+Salmos	52	3	2	Ha lolonel	enfoque
+Salmos	66	18	1	ha chukal	enfoque
+Salmos	69	11	1	ha pichul	enfoque
+Salmos	85	13	1	Ha tojolal	enfoque
+Salmos	94	15	1	ha tojolal	enfoque
+Salmos	119	121	1	Ha wach'il	enfoque
+Salmos	145	15	1	Ha masanil	enfoque
+Proverbios	2	11	1	Ha jelanil	enfoque
+Proverbios	2	16	1	Ha jelanil	enfoque
+Proverbios	3	15	1	Ha jelanil	enfoque
+Proverbios	4	2	1	Ha k'ayb'ub'al	enfoque
+Proverbios	4	17	1	Ha chukal	enfoque
+Proverbios	6	32	1	Ha silab'	enfoque
+Proverbios	8	12	1	Ha jelanil	enfoque
+Proverbios	8	22	1	Ha jelanil	enfoque
+Proverbios	9	6	1	ha jelanil	enfoque
+Proverbios	10	9	1	ha chukal	enfoque
+Proverbios	10	16	1	ha yahelal	enfoque
+Proverbios	11	5	1	ha tojolal	enfoque
+Proverbios	11	6	1	ha tojolal	enfoque
+Proverbios	11	6	2	ha chukal	enfoque
+Proverbios	11	19	1	ha chukal	enfoque
+Proverbios	11	26	1	ha wach'il	enfoque
+Proverbios	11	27	1	ha chukal	enfoque
+Proverbios	12	3	1	Ha chukal	enfoque
+Proverbios	12	20	1	ha tzalajk'olal	enfoque
+Proverbios	13	6	1	Ha chukal	enfoque
+Proverbios	13	14	1	Ha k'ayb'ub'al	enfoque
+Proverbios	13	15	1	ha chukal	enfoque
+Proverbios	13	21	1	ha wach'il	enfoque
+Proverbios	14	34	1	ha tojolal	enfoque
+Proverbios	14	34	2	ha chukal	enfoque
+Proverbios	15	2	1	ha jelanil	enfoque
+Proverbios	15	4	1	Ha lolonel	enfoque
+Proverbios	15	7	1	ha jelanil	enfoque
+Proverbios	15	8	1	Ha silab'	enfoque
+Proverbios	15	26	1	ha lolonel	enfoque
+Proverbios	16	12	1	ha tojolal	enfoque
+Proverbios	16	16	1	ha jelanil	enfoque
+Proverbios	16	24	1	Ha lolonel	enfoque
+Proverbios	17	22	1	Ha tzalajk'olal	enfoque
+Proverbios	17	24	1	ha jelanil	enfoque
+Proverbios	18	21	1	Ha lolonel	enfoque
+Proverbios	20	21	1	Ha b'eyumal	enfoque
+Proverbios	21	14	1	Ha silab'	enfoque
+Proverbios	25	15	1	Ha lolonel	enfoque
+Proverbios	27	20	1	Ha chamel	enfoque
+Proverbios	28	8	1	Ha b'eyumal	enfoque
+Proverbios	29	25	1	Ha xiwk'olal	enfoque
+Eclesiastés	1	6	1	Ha masanil	enfoque
+Eclesiastés	1	13	1	ha masanil	enfoque
+Eclesiastés	2	11	1	ha masanil	enfoque
+Eclesiastés	2	13	1	ha jelanil	enfoque
+Eclesiastés	3	14	1	ha masanil	enfoque
+Eclesiastés	7	2	1	ha chamel	enfoque
+Eclesiastés	7	9	1	ha chichonk'olal	enfoque
+Eclesiastés	7	12	1	Ha jelanil	enfoque
+Eclesiastés	8	16	1	ha masanil	enfoque
+Cantares	4	13	1	ha sat	enfoque
+Cantares	5	11	1	Ha sat	enfoque
+Cantares	8	7	1	Ha masanil	enfoque
+Isaías	1	21	1	ha tojolal	enfoque
+Isaías	3	24	1	Ha pichul	enfoque
+Isaías	3	24	2	Ha sat	enfoque
+Isaías	15	3	1	Ha pichul	enfoque
+Isaías	17	1	1	Ha chonhab'	enfoque
+Isaías	25	2	1	Ha chonhab'	enfoque
+Isaías	32	14	1	Ha chonhab'	enfoque
+Isaías	46	13	1	Ha kolnab'il	enfoque
+Isaías	51	6	1	ha kolnab'il	enfoque
+Isaías	54	14	1	Ha tojolal	enfoque
+Isaías	57	13	1	Ha masanil	enfoque
+Isaías	59	2	1	Ha chukal	enfoque
+Isaías	59	14	1	Ha tojolal	enfoque
+Isaías	60	4	1	ha masanil	enfoque
+Isaías	61	3	1	ha tzalajk'olal	enfoque
+Isaías	66	7	1	Ha chonhab'	enfoque
+Jeremías	3	7	1	Ha chonhab'	enfoque
+Jeremías	9	21	1	Ha chamel	enfoque
+Jeremías	15	2	1	ha wejel	enfoque
+Jeremías	22	3	1	Ha tojolal	enfoque
+Jeremías	36	6	1	ha masanil	enfoque
+Jeremías	46	19	1	Ha chonhab'	enfoque
+Jeremías	49	3	1	ha chonhab'	enfoque
+Jeremías	49	13	1	Ha chonhab'	enfoque
+Jeremías	49	33	1	Ha chonhab'	enfoque
+Lamentaciones	4	6	1	Ha yahelal	enfoque
+Ezequiel	6	12	1	ha wejel	enfoque
+Ezequiel	10	21	1	Ha sat	enfoque
+Ezequiel	13	5	1	Ha lolonel	enfoque
+Ezequiel	15	7	1	ha yahelal	enfoque
+Ezequiel	18	20	1	ha chukal	enfoque
+Ezequiel	18	22	1	ha tojolal	enfoque
+Ezequiel	23	31	1	ha yahelal	enfoque
+Ezequiel	26	17	1	Ha chonhab'	enfoque
+Ezequiel	29	6	1	Ha chonhab'	enfoque
+Ezequiel	31	15	1	ha jolom	enfoque
+Ezequiel	40	10	1	ha sat	enfoque
+Ezequiel	44	17	1	ha pichul	enfoque
+Ezequiel	44	17	2	ha pichul	enfoque
+Ezequiel	47	12	1	Ha sat	enfoque
+Daniel	4	37	1	ha masanil	enfoque
+Oseas	4	16	1	Ha chonhab'	enfoque
+Oseas	5	11	1	Ha chonhab'	enfoque
+Oseas	7	8	1	Ha chonhab'	enfoque
+Oseas	7	11	1	Ha chonhab'	enfoque
+Oseas	7	15	1	ha chukal	enfoque
+Oseas	8	8	1	Ha chonhab'	enfoque
+Oseas	9	16	1	Ha chonhab'	enfoque
+Oseas	10	11	1	ha tojolal	enfoque
+Oseas	11	12	1	Ha chonhab'	enfoque
+Oseas	13	13	1	Ha chonhab'	enfoque
+Oseas	13	16	1	Ha chonhab'	enfoque
+Amós	5	14	1	Ha wach'il	enfoque
+Amós	5	15	1	Ha wach'il	enfoque
+Miqueas	5	2	1	Ha chonhab'	enfoque
+Miqueas	6	2	1	ha chonhab'	enfoque
+Nahum	2	11	1	Ha chonhab'	enfoque
+Nahum	3	7	1	Ha chonhab'	enfoque
+Nahum	3	13	1	Ha b'e	enfoque
+Sofonías	1	13	1	ha masanil	enfoque
+Sofonías	3	9	1	ha masanil	enfoque
+Zacarías	9	3	1	Ha chonhab'	enfoque
+Zacarías	14	4	1	Ha nanhalok	enfoque
+San Marcos	6	21	1	ha masanil	enfoque
+San Marcos	7	11	1	ha masanil	enfoque
+San Marcos	12	44	1	Ha masanil	enfoque
+San Lucas	6	44	1	ha sat	enfoque
+San Juan	11	18	1	Ha chonhab'	enfoque
+Hechos	2	24	1	ha chamel	enfoque
+Romanos	6	12	1	ha chukal	enfoque
+Romanos	6	23	1	ha chukal	enfoque
+Romanos	7	11	1	Ha chukal	enfoque
+Romanos	11	36	1	ha masanil	enfoque
+1 Corintios	3	19	1	ha jelanil	enfoque
+1 Corintios	5	8	1	ha chukal	enfoque
+1 Corintios	14	26	1	Ha masanil	enfoque
+1 Corintios	15	54	1	Ha chamel	enfoque
+Galatas	3	22	1	ha masanil	enfoque
+Galatas	4	25	1	Ha chonhab'	enfoque
+Filipenses	1	13	1	ha masanil	enfoque
+Colosenses	2	9	1	Ha masanil	enfoque
+Colosenses	2	17	1	ha masanil	enfoque
+2 Tesalonicenses	2	7	1	ha chukal	enfoque
+2 Timoteo	1	15	1	ha masanil	enfoque
+2 Timoteo	3	16	1	Ha masanil	enfoque
+Hebreos	1	9	1	ha chukal	enfoque
+Hebreos	3	4	1	ha masanil	enfoque
+Hebreos	11	4	1	ha silab'	enfoque
+1 San Pedro	3	11	1	ha junk'olal	enfoque
+1 San Juan	3	4	1	ha chukal	enfoque
+Apocalipsis	1	16	1	Ha sat	enfoque
+Apocalipsis	21	4	1	ha masanil	enfoque
