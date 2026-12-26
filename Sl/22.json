@@ -7,7 +7,7 @@
   "verses": [
     {
       "number": "1",
-      "text": "Hach hin Diosal, hach hin Diosal, ¿tas wal yuj tzin aktejkani? ¿tas wal yuj max hin ha kolo' ayik tz'el waw t'a skal hin yahelal?"
+      "text": "Hach hin Diosal, hach hin Diosal, ¿tas wal yuj tzin aktejkani? ¿tas wal yuj max hin ha kolo' ayik tz'el waw t'a skal hinyahelal?"
     },
     {
       "number": "2",
@@ -19,7 +19,7 @@
     },
     {
       "number": "4",
-      "text": "Ha heb' ko mam kicham, yak'nak hach och heb' yipok sk'o'ol, yalnak sb'a heb' t'ayach, yuj chi' ha kolnakkanel heb'. Yak'annak hach och heb' t'a sk'o'ol, yuj chi' maj k'ixwokel-laj heb'."
+      "text": "Ha heb' komam kicham, yak'nak hach och heb' yipok sk'o'ol, yalnak sb'a heb' t'ayach, yuj chi' ha kolnakkanel heb'. Yak'annak hach och heb' t'a sk'o'ol, yuj chi' maj k'ixwokel-laj heb'."
     },
     {
       "number": "5",
@@ -27,7 +27,7 @@
     },
     {
       "number": "6",
-      "text": "Ha heb' tzin hilani, sb'uchwaj heb' t'ayin, syet'tej hin sat heb', syak'an ib'xok sjolom heb'."
+      "text": "Ha heb' tzin hilani, sb'uchwaj heb' t'ayin, syet'tej hinsat heb', syak'an ib'xok sjolom heb'."
     },
     {
       "number": "7",
@@ -35,19 +35,19 @@
     },
     {
       "number": "8",
-      "text": "Yel toni, ha'ach ix hin ak' aljok. Ayik wanto hin chuni t'a hin nun, ix hin ha tanhwej."
+      "text": "Yel toni, ha'ach ix hin ak' aljok. Ayik wanto hin chuni t'a hinnun, ix hin ha tanhwej."
     },
     {
       "number": "9",
-      "text": "Atax ix hin alji ix hin ochkan t'a yol ha k'ab'. Atax ay hin ek' t'a yol sk'o'ol hin nun, hin Diosal hachtaxoni."
+      "text": "Atax ix hin alji ix hin ochkan t'a yol hak'ab'. Atax ay hin ek' t'a yol sk'o'ol hinnun, hin Diosal hachtaxoni."
     },
     {
       "number": "10",
-      "text": "Yuj chi' jun, manh ha b'esel ha b'a t'ayin. Ay hin och t'a niwak yahelal, malaj pax mach tz'och wet'ok."
+      "text": "Yuj chi' jun, manh ha b'esel hab'a t'ayin. Ay hin och t'a niwak yahelal, malaj pax mach tz'och wet'ok."
     },
     {
       "number": "11",
-      "text": "Toxo ix oymaj heb' ajk'olal t'a hin patik, icha wal juntzanh owal wakax t'a yol yik Basán, icha wal chi' heb'."
+      "text": "Toxo ix oymaj heb' ajk'olal t'a hinpatik, icha wal juntzanh owal wakax t'a yol yik Basán, icha wal chi' heb'."
     },
     {
       "number": "12",
@@ -55,15 +55,15 @@
     },
     {
       "number": "13",
-      "text": "Wan yelkan wip, icha wal tz'aj stob'b'at ha ha'. Toxo ix yaktej sb'a hin b'akil, ha wal hin pixan, toxo ix ulaxb'at t'a yol hin k'o'ol icha wal nok' chak'ib'."
+      "text": "Wan yelkan wip, icha wal tz'aj stob'b'at ha ha'. Toxo ix yaktej sb'a hin b'akil, ha wal hinpixan, toxo ix ulaxb'at t'a yol hink'o'ol icha wal nok' chak'ib'."
     },
     {
       "number": "14",
-      "text": "Toxo ix takji yol hin jaj, icha wal junok takinh lu'um. Toxo ix k'e lotzan wak' stakji, ix hin ak'anem t'a skal pokok icha wal junok chamnak."
+      "text": "Toxo ix takji yol hinjaj, icha wal junok takinh lu'um. Toxo ix k'e lotzan wak' stakji, ix hin ak'anem t'a skal pokok icha wal junok chamnak."
     },
     {
       "number": "15",
-      "text": "Jun wal nhilanh heb' chuk ix och b'uyan t'ayin icha wal nok' tz'i', ix yol hin k'ab' heb' yet' wok."
+      "text": "Jun wal nhilanh heb' chuk ix och b'uyan t'ayin icha wal nok' tz'i', ix yol hink'ab' heb' yet' wok."
     },
     {
       "number": "16",
@@ -71,7 +71,7 @@
     },
     {
       "number": "17",
-      "text": "Ha'in pichul, ix spukek' heb' t'a spatik. Haxo t'a hin pichul jukan, ix yak' suerte heb'."
+      "text": "Ha'in pichul, ix spukek' heb' t'a spatik. Haxo t'a hinpichul jukan, ix yak' suerte heb'."
     },
     {
       "number": "18",
@@ -91,7 +91,7 @@
     },
     {
       "number": "22",
-      "text": "Mach honh ay yelk'och Jehová t'a ko sat, kalek wach' lolonel t'ay. B'inajnakokab' ku'uj masanil honh yinhtilal honh winhaj Jacob. Masanil honh yinhtilal honh Israel, kak'ekem ko b'a t'ay."
+      "text": "Mach honh ay yelk'och Jehová t'a kosat, kalek wach' lolonel t'ay. B'inajnakokab' ku'uj masanil honh yinhtilal honh winhaj Jacob. Masanil honh yinhtilal honh Israel, kak'ekem kob'a t'ay."
     },
     {
       "number": "23",
@@ -99,7 +99,7 @@
     },
     {
       "number": "24",
-      "text": "Mamin Jehová, ol hach hin b'itej t'a yichanh junok sniwan molchajelal heb' ha chonhab' yet' t'a yichanh heb' tzach xajanani. Ol wak'elk'och hin ti' ix wak' t'ayach."
+      "text": "Mamin Jehová, ol hach hin b'itej t'a yichanh junok sniwan molchajelal heb' hachonhab' yet' t'a yichanh heb' tzach xajanani. Ol wak'elk'och hinti' ix wak' t'ayach."
     },
     {
       "number": "25",
