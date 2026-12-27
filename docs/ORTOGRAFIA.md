@@ -93,10 +93,11 @@ fix_tu_quien.py entrada.xml tools/tu_quien.tsv salida.xml
 
 Comprobaciones después de cada cambio: 29,991 versículos, mismas etiquetas, y que solo cambien los signos previstos (al quitar espacios, h y saltillos el texto debe ser idéntico al anterior).
 
-## Estado (27-dic-2026)
+## Estado (26-dic-2026)
 
-- Publicado (`mybible-2026-12-27`): reglas 1 a 9.
-- Pendiente: préstamos por decidir (regla 2) y palabras chuj fuera de `posesivos.txt`.
+- Publicado (`mybible-2026-12-28`): reglas 1 a 9 y los cinco préstamos de la regla 2.
+- Pendiente: palabras chuj fuera de `posesivos.txt`.
+- La fecha del módulo debe ser siempre posterior a la anterior: si dos versiones comparten fecha, MyBible puede no ofrecer la actualización.
 
 ## Publicar
 
