@@ -24,7 +24,7 @@ Las decisiones palabra por palabra están en `tools/decisiones.tsv` (tipo, antes
 - Conservan su letra: *vino, uva, vaso, copa, cajón, sacerdote, nación, polencía*; David, Eva, Jehová. No se les aplica c → k ni v → w.
 - Los prefijos y sufijos chuj sí van en alfabeto ALMG: *snación, sacerdote'ok*.
 - Los ya adaptados que la ALMG escribe así se quedan: *tumin, wakax, kalnel, b'uru, koxtal, pan*. *Opisio* se queda así.
-- Por decidir: *serwil, pawor, wisagre, waranda, alkabar*.
+- También *servil, pavor, visagre, varanda, alcabar* (decisión del hablante, 26-dic-2026; la ALMG no trae ninguna y el texto original las escribía con c o v).
 
 ## 3. Vocales juntas
 

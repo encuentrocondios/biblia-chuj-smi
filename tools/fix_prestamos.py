@@ -5,7 +5,7 @@
 Regla: palabra española tal cual -> ortografía española; prefijos y sufijos chuj conservan
 el alfabeto de la ALMG (s-nación, sacerdote-ok, w-aceite, k-et-creyente-al). Los préstamos
 adaptados que la ALMG escribe con k (alkal, kalnel, koxtal, mantekat) y los de forma no
-española (serwil, kostil, wentena) no se tocan.
+española (kostil, wentena) no se tocan.
 
 Necesita el texto original como referencia:  git show 2b5b0d3:CHSM.xml > original.xml
 Uso: fix_prestamos.py CHSM.xml original.xml SPARV.xml salida.xml cambios.csv
