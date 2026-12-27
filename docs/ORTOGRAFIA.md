@@ -93,10 +93,9 @@ fix_tu_quien.py entrada.xml tools/tu_quien.tsv salida.xml
 
 Comprobaciones después de cada cambio: 29,991 versículos, mismas etiquetas, y que solo cambien los signos previstos (al quitar espacios, h y saltillos el texto debe ser idéntico al anterior).
 
-## Estado (26-dic-2026)
+## Estado (27-dic-2026)
 
-- Publicado (`mybible-2026-12-26b`): reglas 1 a 6.
-- Reglas 7, 8 y 9: listas, sin publicar. Salen de la versión publicada con los tres últimos comandos.
+- Publicado (`mybible-2026-12-27`): reglas 1 a 9.
 - Pendiente: préstamos por decidir (regla 2) y palabras chuj fuera de `posesivos.txt`.
 
 ## Publicar
