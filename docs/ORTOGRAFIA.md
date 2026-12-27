@@ -43,7 +43,7 @@ Una sola palabra: **ha'in, ha'ach, ha', ha'onh, ha'ex**, también con partícula
 
 ## 6. Posesivo
 
-- Junto a la palabra chuj: *hinmam, hak'o'ol, kochonhab', heb'a, hink'inal*. Palabras en `tools/posesivos.txt`.
+- Junto a la palabra chuj: *hinmam, hak'o'ol, kochonhab', heb'a, hink'inal, hinchay*. Palabras en `tools/posesivos.txt`.
 - **Separado ante préstamos sin adaptar**: *ko Diosal, hin gana, he pensar* (decisión del hablante; la ALMG no hace esta excepción). *sDiosal* va junto porque la s no puede ir sola.
 - Ante vocal las marcas son w-, h-, y-, k-, hey-: *wixim, hixim, yixim, kixim, heyixim*.
 - **«Ha» separado no es «tu»**, señala: *Ha chonhab' Betel chi'* (habla el narrador), *Ha masanil heb'*. Los 254 casos están en `tools/posesivos_separados.tsv`.

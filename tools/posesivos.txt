@@ -68,3 +68,4 @@ b'uru
 tumin
 koxtal
 pan
+chay
